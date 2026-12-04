@@ -1,0 +1,6 @@
+Enter the path to the registrations.csv file (ie c:/tmp/registration.csv): registration.csv
+File not found. Enter the path again: registration.csv
+File not found. Enter the path again: registration.csv
+File not found. Enter the path again: /Users/jacobpatterson/Desktop/FinalProject/registration.csv
+Enter the path where output.txt should be saved (ie c:/tmp/output.txt): output.txt
+The output file can be found at: output.txt
